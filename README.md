@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="AIDA64 Extreme 2026 logo" width="96"></p>
 <h1 align="center">AIDA64 Extreme 2026</h1>
 <p align="center">Hardware inventory, live sensor monitoring, benchmarks and stability testing for 64-bit Windows PCs</p>
+<p align="center"><b>AIDA64 Extreme 2026 8.50.8600 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-GPL-3.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -102,6 +103,14 @@ Yes. Sensor readings can be placed on an OSD panel, in the system tray, on a Sen
 It is a native 64-bit application with no .NET or Java dependency. Some optional GPU and OpenCL features rely on the vendor graphics drivers installed on the system.
 
 </details>
+
+<details>
+<summary>Where can I download AIDA64 Extreme 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the AIDA64 Extreme 2026 8.50.8600 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: aida64 2026 free download, aida64 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 
