@@ -1,12 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="AIDA64 Extreme 2026 logo" width="96"></p>
 <h1 align="center">AIDA64 Extreme 2026</h1>
 <p align="center">Hardware inventory, live sensor monitoring, benchmarks and stability testing for 64-bit Windows PCs</p>
-<p align="center"><b>AIDA64 Extreme 2026 8.50.8600 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
+<p align="center"><b>AIDA64 Extreme 2026 8.50.8600 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-GPL-3.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-8.50.8600-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -18,17 +20,18 @@ The same window streams live temperature, voltage, fan speed and power readings 
 
 ## Screenshots
 
-![AIDA64 Extreme Detailed Summary page listing computer and system information](screenshots/aida64_detailed_summary.png)
+![AIDA64 Extreme Detailed Summary page listing computer and system information](screenshots/aida64-2026-2.png)
 
-![AIDA64 Extreme Sensor information page with live temperature, voltage and fan readings](screenshots/aida64_sensor_information.png)
+![AIDA64 Extreme Sensor information page with live temperature, voltage and fan readings](screenshots/aida64-2026-3.png)
 
-![AIDA64 Extreme CPU benchmark results window](screenshots/aida64_cpu_benchmarks.png)
+![AIDA64 Extreme CPU benchmark results window](screenshots/aida64-2026-1.png)
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - Deep hardware inventory. Over 50 pages describe CPU, motherboard, chipset, memory timings, GPU, drives, audio, network and peripherals, sourced from the 250,000-entry hardware database.
 - Software audit. Another 50-plus pages list installed applications, licenses, security software, running processes, services, DLLs, startup programs and Windows settings.
@@ -39,7 +42,14 @@ The same window streams live temperature, voltage, fan speed and power readings 
 - Drive condition estimates. New in 8.50, hard disk drives get a condition estimate alongside SMART attributes and temperature to give a rough read on remaining lifetime.
 - Reports and external displays. Export HTML, CSV, MHTML or plain-text reports, and push readings to 50-plus LCD and VFD screens, Logitech and Razer keyboards, or remote phones and tablets.
 
-## How it works
+## What's new in 8.50.8600
+
+- **Deep hardware inventory**
+- **Software audit**
+- **Live sensor monitoring**
+- **SensorPanel and Gauge Generator**
+
+## How to install
 
 1. Press the download button on this page and save the AIDA64 Extreme 8.50.8600 trial package (self-installing EXE or portable ZIP) from the landing page.
 2. Run the installer, or unpack the portable ZIP if you want to keep the tool on a USB stick, then launch aida64.exe.
@@ -119,6 +129,13 @@ Independent build page. FinalWire, AIDA64 and the AIDA64 logo are trademarks of 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: aida64 2026 · aida64 2026 free download · aida64 2026 full version · aida64 2026 offline installer · aida64 2026 windows 11 · aida64 2026 windows 10 · aida64 2026 setup · aida64 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
