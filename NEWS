@@ -3,3 +3,4 @@
 - better subtitle handling
 - smoothed seeking on network streams
 - fixed crash on window resize
+- 28 Dec 2026: small build and docs fixes
