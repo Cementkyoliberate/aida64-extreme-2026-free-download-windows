@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_aida64-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 AIDA64 Extreme 2026 is FinalWire's hardware diagnostics and benchmarking tool for 64-bit Windows. Build 8.50.8600 was published on 1 December 2026. It identifies CPU, motherboard, memory, GPU, storage, battery and monitor details without opening the case, drawing on a hardware database of more than 250,000 entries, and it shows over 50 pages of hardware information alongside 50-plus pages covering installed programs, licenses, processes and Windows settings.
@@ -27,7 +27,7 @@ The same window streams live temperature, voltage, fan speed and power readings 
 ![AIDA64 Extreme CPU benchmark results window](screenshots/aida64-2026-1.png)
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_aida64-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -127,7 +127,7 @@ Use the download button on this page — it opens the AIDA64 Extreme 2026 8.50.8
 Independent build page. FinalWire, AIDA64 and the AIDA64 logo are trademarks of their respective owners. No affiliation or endorsement is claimed, and the package is provided without warranty.
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_aida64-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 
