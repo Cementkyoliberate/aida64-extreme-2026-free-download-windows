@@ -32,7 +32,6 @@ The same window streams live temperature, voltage, fan speed and power readings 
 
 ## Features
 
-
 - Deep hardware inventory. Over 50 pages describe CPU, motherboard, chipset, memory timings, GPU, drives, audio, network and peripherals, sourced from the 250,000-entry hardware database.
 - Software audit. Another 50-plus pages list installed applications, licenses, security software, running processes, services, DLLs, startup programs and Windows settings.
 - Live sensor monitoring. Reads temperatures, voltages, fan speeds and power draw from 250-plus devices and can show them in the tray, on an OSD panel, on a desktop gadget, on LCD/VFD displays or on a custom SensorPanel.
@@ -121,7 +120,6 @@ Use the download button on this page — it opens the AIDA64 Extreme 2026 8.50.8
 
 </details>
 
-
 ## Notes
 
 Independent build page. FinalWire, AIDA64 and the AIDA64 logo are trademarks of their respective owners. No affiliation or endorsement is claimed, and the package is provided without warranty.
@@ -129,9 +127,6 @@ Independent build page. FinalWire, AIDA64 and the AIDA64 logo are trademarks of 
 <p align="center">
   <a href="https://software-expert.cc/download_aida64-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: aida64 2026 · aida64 2026 free download · aida64 2026 full version · aida64 2026 offline installer · aida64 2026 windows 11 · aida64 2026 windows 10 · aida64 2026 setup · aida64 2026 x64*
 
 ## Credits
 
